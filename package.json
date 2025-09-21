@@ -1,0 +1,35 @@
+{
+  "name": "live-portfolio-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive portfolio website with live GitHub integration",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build step required'",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:vercel": "vercel --prod",
+    "deploy:firebase": "firebase deploy"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "github",
+    "responsive",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Ponselvan Ramanadhan",
+  "license": "MIT",
+  "devDependencies": {
+    "netlify-cli": "^12.0.0",
+    "vercel": "^28.0.0",
+    "firebase-tools": "^12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ponselvan-ramanadhan/live-portfolio-website.git"
+  },
+  "homepage": "https://ponselvan-ramanadhan.github.io/live-portfolio-website"
+}

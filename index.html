@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponselvan Ramanadhan - UI/UX Designer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Ponselvan</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in">
+                    Hi, I'm <span class="highlight">Ponselvan Ramanadhan</span>
+                </h1>
+                <p class="hero-subtitle fade-in stagger-1">UI/UX Designer</p>
+                <p class="hero-description fade-in stagger-2">
+                    I am a passionate UI/UX designer with a strong focus on creating user-centered designs that are both beautiful and functional. 
+                    I specialize in designing intuitive interfaces that enhance user experience and drive engagement.
+                </p>
+                <div class="hero-buttons fade-in stagger-3">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links fade-in stagger-4">
+                    <a href="#" class="social-link" id="github-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link" id="linkedin-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link" id="twitter-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card scale-in stagger-2">
+                    <div class="profile-image">
+                        <img src="https://via.placeholder.com/300x300/4f46e5/ffffff?text=Your+Photo" alt="Profile" id="profile-img">
+                    </div>
+                    <div class="profile-info">
+                        <h3 id="github-username">Loading...</h3>
+                        <p id="github-bio">Loading bio...</p>
+                        <div class="github-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="repo-count">0</span>
+                                <span class="stat-label">Repositories</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="follower-count">0</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <p>
+                        I am a passionate UI/UX designer with a strong focus on creating user-centered designs that are both beautiful and functional. 
+                        I specialize in designing intuitive interfaces that enhance user experience and drive engagement.
+                    </p>
+                    <p>
+                        My design process involves thorough user research, wireframing, prototyping, and iterative design to ensure that every 
+                        interface I create meets the needs of both users and businesses. I believe in the power of good design to solve real problems.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item fade-in stagger-1">
+                        <i class="fas fa-code"></i>
+                        <span>1+ Years Experience</span>
+                    </div>
+                    <div class="stat-item fade-in stagger-2">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>4+ Projects Completed</span>
+                    </div>
+                    <div class="stat-item fade-in stagger-3">
+                        <i class="fas fa-users"></i>
+                        <span>Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category slide-in-left">
+                    <h3>Design Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item fade-in stagger-1">
+                            <i class="fas fa-palette"></i>
+                            <span>UI Design</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-2">
+                            <i class="fas fa-users"></i>
+                            <span>UX Design</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-3">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-4">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Prototyping</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-5">
+                            <i class="fas fa-sitemap"></i>
+                            <span>Wireframing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in stagger-1">
+                    <h3>Research & Analysis</h3>
+                    <div class="skill-items">
+                        <div class="skill-item fade-in stagger-1">
+                            <i class="fas fa-search"></i>
+                            <span>User Research</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-2">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Analytics</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-3">
+                            <i class="fas fa-comments"></i>
+                            <span>User Testing</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-4">
+                            <i class="fas fa-brain"></i>
+                            <span>Information Architecture</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category slide-in-right">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item fade-in stagger-1">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-2">
+                            <i class="fab fa-adobe"></i>
+                            <span>Adobe Creative Suite</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-3">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="skill-item fade-in stagger-4">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>Visual Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Portfolio Design Project -->
+                <div class="project-card fade-in stagger-1">
+                    <div class="project-image">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Ponselvan Portfolio (Figma Design)</h3>
+                        <p class="project-description">A clean, modern, and responsive portfolio design showcasing my design thinking and attention to detail.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">UI/UX Design</span>
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i>
+                                View Case Study
+                            </a>
+                            <a href="#" class="project-link secondary">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Prototype
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Meeting App Project -->
+                <div class="project-card fade-in stagger-2">
+                    <div class="project-image">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Video Meeting App</h3>
+                        <p class="project-description">A remote desktop application focusing on video calls, screen sharing, and remote control functionality.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">UI/UX Design</span>
+                            <span class="tech-tag">Prototyping</span>
+                            <span class="tech-tag">User Flow</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i>
+                                View Case Study
+                            </a>
+                            <a href="#" class="project-link secondary">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Prototype
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Platform Project -->
+                <div class="project-card fade-in stagger-3">
+                    <div class="project-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Learning Platform</h3>
+                        <p class="project-description">An engaging learning platform designed for both students and instructors, focusing on course management and collaboration.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">User Research</span>
+                            <span class="tech-tag">UI Design</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i>
+                                View Case Study
+                            </a>
+                            <a href="#" class="project-link secondary">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Prototype
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 100 Days UI/UX Challenge Project -->
+                <div class="project-card fade-in stagger-4">
+                    <div class="project-image">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">100 Days UI/UX Design Challenge</h3>
+                        <p class="project-description">I'm currently undertaking a self-driven 100 Days UI/UX Design Challenge to improve my design thinking, visual design, and prototyping skills. Every day, I complete a focused design task—from wireframes and interfaces to design systems and user flows—using tools like Figma.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Daily Challenge</span>
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Design Systems</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i>
+                                View Case Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>
+                        I'm always interested in new opportunities and exciting projects.
+                        Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span id="contact-email">selvanselvan93811@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8008752362</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nagari, Andhra Pradesh, India</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Ponselvan Ramanadhan. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GitHub Update Indicator -->
+    <div class="github-update-indicator" id="github-update-indicator">
+        <i class="fab fa-github"></i>
+        <span>Checking for updates...</span>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+    <div class="cursor-trail" id="cursor-trail"></div>
+    <div class="cursor-glow-sphere" id="cursor-glow-sphere"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
